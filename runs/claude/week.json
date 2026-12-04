@@ -1,0 +1,3096 @@
+{
+ "rows": [
+  {
+   "id": "CO08",
+   "callout": "CO08",
+   "shift": "S059",
+   "client": "Mrs. Pace",
+   "start": 540,
+   "opened": -210,
+   "status": "filled",
+   "escalated": false,
+   "offers": 6,
+   "eligible": 6,
+   "why_not": {
+    "over 12 hours that day": 2,
+    "not available that day or time": 10,
+    "already booked or cannot get there": 8,
+    "client asks for a female caregiver": 3
+   },
+   "by": "Gabriela Kirby",
+   "filled_at": -176,
+   "minutes_to_fill": 34,
+   "drive_min": 29.5,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  },
+  {
+   "id": "CO01",
+   "callout": "CO01",
+   "shift": "S006",
+   "client": "Mr. Petty",
+   "start": 420,
+   "opened": -150,
+   "status": "filled",
+   "escalated": false,
+   "offers": 3,
+   "eligible": 5,
+   "why_not": {
+    "over 12 hours that day": 1,
+    "not available that day or time": 16,
+    "already booked or cannot get there": 7
+   },
+   "by": "Latoya Ivey",
+   "filled_at": -136,
+   "minutes_to_fill": 14,
+   "drive_min": 41.9,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  },
+  {
+   "id": "CO09",
+   "callout": "CO09",
+   "shift": "S056",
+   "client": "Mrs. Easler",
+   "start": 480,
+   "opened": -60,
+   "status": "filled",
+   "escalated": false,
+   "offers": 2,
+   "eligible": 2,
+   "why_not": {
+    "over 12 hours that day": 1,
+    "not trained for Hoyer lift transfers": 18,
+    "not available that day or time": 3,
+    "already booked or cannot get there": 3,
+    "client asks for a female caregiver": 2
+   },
+   "by": "Teresa Morrow",
+   "filled_at": 380,
+   "minutes_to_fill": 440,
+   "drive_min": 25.8,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  },
+  {
+   "id": "CO02",
+   "callout": "CO02",
+   "shift": "S016",
+   "client": "Mr. Burnett",
+   "start": 2400,
+   "opened": 2310,
+   "status": "filled",
+   "escalated": false,
+   "offers": 8,
+   "eligible": 8,
+   "why_not": {
+    "already booked or cannot get there": 12,
+    "not available that day or time": 9
+   },
+   "by": "Marcus Sarratt",
+   "filled_at": 2324,
+   "minutes_to_fill": 14,
+   "drive_min": 15.4,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 30
+  },
+  {
+   "id": "CO06",
+   "callout": "CO06",
+   "shift": "S042",
+   "client": "Mr. Sims",
+   "start": 2640,
+   "opened": 2490,
+   "status": "filled",
+   "escalated": false,
+   "offers": 4,
+   "eligible": 4,
+   "why_not": {
+    "already booked or cannot get there": 3,
+    "does not work overnights": 20,
+    "not available that day or time": 2
+   },
+   "by": "Teresa Morrow",
+   "filled_at": 2494,
+   "minutes_to_fill": 4,
+   "drive_min": 29.6,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 30
+  },
+  {
+   "id": "CO04a",
+   "callout": "CO04",
+   "shift": "S075",
+   "client": "Mr. Lyles",
+   "start": 3600,
+   "opened": 2760,
+   "status": "filled",
+   "escalated": false,
+   "offers": 6,
+   "eligible": 9,
+   "why_not": {
+    "over 12 hours that day": 1,
+    "not available that day or time": 1,
+    "not trained for dementia care": 9,
+    "already booked or cannot get there": 9
+   },
+   "by": "Andre Tolleson",
+   "filled_at": 3231,
+   "minutes_to_fill": 471,
+   "drive_min": 23.2,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  },
+  {
+   "id": "CO04b",
+   "callout": "CO04",
+   "shift": "S076",
+   "client": "Mr. Lyles",
+   "start": 3900,
+   "opened": 2760,
+   "status": "filled",
+   "escalated": false,
+   "offers": 5,
+   "eligible": 5,
+   "why_not": {
+    "not available that day or time": 5,
+    "already booked or cannot get there": 10,
+    "not trained for dementia care": 9
+   },
+   "by": "Andre Tolleson",
+   "filled_at": 3239,
+   "minutes_to_fill": 479,
+   "drive_min": 0.0,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  },
+  {
+   "id": "CO05",
+   "callout": "CO05",
+   "shift": "S071",
+   "client": "Mrs. Bobo",
+   "start": 3600,
+   "opened": 3180,
+   "status": "filled",
+   "escalated": false,
+   "offers": 8,
+   "eligible": 8,
+   "why_not": {
+    "over 12 hours that day": 1,
+    "not available that day or time": 1,
+    "not trained for dementia care": 9,
+    "already booked or cannot get there": 7,
+    "client asks for a female caregiver": 3
+   },
+   "by": "Jasmine Vinson",
+   "filled_at": 3247,
+   "minutes_to_fill": 67,
+   "drive_min": 31.2,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  },
+  {
+   "id": "CO07",
+   "callout": "CO07",
+   "shift": "S114",
+   "client": "Mrs. Hernandez",
+   "start": 5340,
+   "opened": 5250,
+   "status": "unfilled",
+   "escalated": true,
+   "offers": 0,
+   "eligible": 0,
+   "why_not": {
+    "not available that day or time": 3,
+    "client speaks Spanish": 22,
+    "already booked or cannot get there": 4
+   }
+  },
+  {
+   "id": "CO03",
+   "callout": "CO03",
+   "shift": "S040",
+   "client": "Mrs. Gonzalez",
+   "start": 6780,
+   "opened": 5640,
+   "status": "unfilled",
+   "escalated": true,
+   "offers": 1,
+   "eligible": 1,
+   "why_not": {
+    "caregiver cannot work in homes with dogs": 1,
+    "client speaks Spanish": 17,
+    "not trained for dementia care": 9,
+    "not available that day or time": 1
+   }
+  },
+  {
+   "id": "CO10",
+   "callout": "CO10",
+   "shift": "S027",
+   "client": "Mrs. Bishop",
+   "start": 7680,
+   "opened": 7140,
+   "status": "unfilled",
+   "escalated": true,
+   "offers": 4,
+   "eligible": 4,
+   "why_not": {
+    "not available that day or time": 5,
+    "already booked or cannot get there": 8,
+    "not trained for dementia care": 9,
+    "client asks for a female caregiver": 3
+   }
+  },
+  {
+   "id": "CO11",
+   "callout": "CO11",
+   "shift": "S099",
+   "client": "Mrs. Wingo",
+   "start": 7740,
+   "opened": 7590,
+   "status": "filled",
+   "escalated": false,
+   "offers": 10,
+   "eligible": 10,
+   "why_not": {
+    "caregiver cannot work in homes with dogs": 3,
+    "already booked or cannot get there": 7,
+    "not available that day or time": 5,
+    "client asks for a female caregiver": 3,
+    "over 12 hours that day": 1
+   },
+   "by": "Gabriela Kirby",
+   "filled_at": 7622,
+   "minutes_to_fill": 32,
+   "drive_min": 43.1,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  },
+  {
+   "id": "CO12",
+   "callout": "CO12",
+   "shift": "S157",
+   "client": "Mr. Vaughn",
+   "start": 9120,
+   "opened": 8700,
+   "status": "filled",
+   "escalated": false,
+   "offers": 10,
+   "eligible": 10,
+   "why_not": {
+    "not available that day or time": 7,
+    "already booked or cannot get there": 12
+   },
+   "by": "Teresa Morrow",
+   "filled_at": 8982,
+   "minutes_to_fill": 282,
+   "drive_min": 35.9,
+   "ot_hours": 0.0,
+   "knows_client": false,
+   "late_min": 0
+  }
+ ],
+ "log": [
+  {
+   "t": -210,
+   "open": null,
+   "from": "Carmen Nesbitt",
+   "to": "agency",
+   "text": "Hola, no voy a poder trabajar mañana en la mañana, estoy enferma. Perdón",
+   "kind": "inbound"
+  },
+  {
+   "t": -210,
+   "open": null,
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Gracias por avisar, Carmen. Buscamos quien cubra: Mrs. Pace Mon 9 am. Cuídese.",
+   "kind": "text"
+  },
+  {
+   "t": -210,
+   "open": "CO08",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mrs. Pace Mon 9:00 AM to 1:00 PM. 6 can cover. Best: Brittany 18.4 min; Sonia 19.9 min; Jasmine 25.2 min; Teresa 27.3 min; Gabriela 29.5 min.",
+   "kind": "system"
+  },
+  {
+   "t": -210,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Brittany Gossett",
+   "text": "Hi Brittany, can you cover Mrs. Pace Mon 9 am to 1 pm? About 18 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -210,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Sonia Cash",
+   "text": "Hi Sonia, can you cover Mrs. Pace Mon 9 am to 1 pm? About 20 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -210,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Hi Jasmine, can you cover Mrs. Pace Mon 9 am to 1 pm? About 25 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -206,
+   "open": "CO08",
+   "from": "Brittany Gossett",
+   "to": "agency",
+   "text": "👍",
+   "kind": "reply"
+  },
+  {
+   "t": -205,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Brittany Gossett",
+   "text": "Just to confirm, can you take it? Reply YES or NO.",
+   "kind": "text"
+  },
+  {
+   "t": -195,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "Hi Teresa, can you cover Mrs. Pace Mon 9 am to 1 pm? About 27 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -195,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "Hi Gabriela, can you cover Mrs. Pace Mon 9 am to 1 pm? About 30 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -195,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Hi Tamika, can you cover Mrs. Pace Mon 9 am to 1 pm? About 30 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -193,
+   "open": "CO08",
+   "from": "Brittany Gossett",
+   "to": "agency",
+   "text": "can't, sorry",
+   "kind": "reply"
+  },
+  {
+   "t": -193,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Brittany Gossett",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": -189,
+   "open": "CO08",
+   "from": "Gabriela Kirby",
+   "to": "agency",
+   "text": "call me",
+   "kind": "reply"
+  },
+  {
+   "t": -188,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "Just to confirm, can you take it? Reply YES or NO.",
+   "kind": "text"
+  },
+  {
+   "t": -188,
+   "open": "CO08",
+   "from": "Sonia Cash",
+   "to": "agency",
+   "text": "not this time",
+   "kind": "reply"
+  },
+  {
+   "t": -188,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Sonia Cash",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": -186,
+   "open": "CO08",
+   "from": "Teresa Morrow",
+   "to": "agency",
+   "text": "No puedo mañana, lo siento",
+   "kind": "reply"
+  },
+  {
+   "t": -186,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": -176,
+   "open": "CO08",
+   "from": "Gabriela Kirby",
+   "to": "agency",
+   "text": "ok yes I can do it",
+   "kind": "reply"
+  },
+  {
+   "t": -176,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "You're booked: Mrs. Pace Mon 9 am to 1 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": -176,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": -176,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": -175,
+   "open": "CO08",
+   "from": "agent",
+   "to": "Donna Pace (husband)",
+   "text": "Hi Donna, a quick schedule update: Gabriela will be covering Mrs. Pace's visit on Monday, Dec 7, from 9 am to 1 pm. This will be her first visit with Mrs. Pace, and she's looking forward to meeting you both. Please call us with any questions. - the office",
+   "kind": "family"
+  },
+  {
+   "t": -175,
+   "open": "CO08",
+   "from": "Jasmine Vinson",
+   "to": "agency",
+   "text": "Wish I could but no",
+   "kind": "reply"
+  },
+  {
+   "t": -150,
+   "open": null,
+   "from": "Crystal Jeter",
+   "to": "agency",
+   "text": "hey its Crystal. my son has a fever and I cant leave him, I wont make it to Mr. Petty tomorrow at 7 am. so sorry",
+   "kind": "inbound"
+  },
+  {
+   "t": -150,
+   "open": null,
+   "from": "agent",
+   "to": "Crystal Jeter",
+   "text": "Thanks for letting us know, Crystal. We will find coverage for Mr. Petty Mon 7 am. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": -150,
+   "open": "CO01",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mr. Petty Mon 7:00 AM to 11:00 AM. 5 can cover. Best: Latoya 41.9 min; Sonia 48.8 min; Jasmine 54.6 min; Teresa 56.2 min; Andre 60.8 min.",
+   "kind": "system"
+  },
+  {
+   "t": -150,
+   "open": "CO01",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Hi Latoya, can you cover Mr. Petty Mon 7 am to 11 am? About 42 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -150,
+   "open": "CO01",
+   "from": "agent",
+   "to": "Sonia Cash",
+   "text": "Hi Sonia, can you cover Mr. Petty Mon 7 am to 11 am? About 49 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -150,
+   "open": "CO01",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Hi Jasmine, can you cover Mr. Petty Mon 7 am to 11 am? About 55 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": -136,
+   "open": "CO01",
+   "from": "Latoya Ivey",
+   "to": "agency",
+   "text": "Yes ma'am I can go",
+   "kind": "reply"
+  },
+  {
+   "t": -136,
+   "open": "CO01",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "You're booked: Mr. Petty Mon 7 am to 11 am. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": -136,
+   "open": "CO01",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": -136,
+   "open": "CO01",
+   "from": "agent",
+   "to": "Sonia Cash",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": -135,
+   "open": "CO01",
+   "from": "agent",
+   "to": "Pam Petty (husband)",
+   "text": "Hi Pam, a quick schedule update: Latoya will be covering Mr. Petty's visit on Monday, Dec 7, from 7 am to 11 am. This will be her first visit with him. Please call us with any questions. Thank you! - the office",
+   "kind": "family"
+  },
+  {
+   "t": -128,
+   "open": "CO01",
+   "from": "Sonia Cash",
+   "to": "agency",
+   "text": "Can't, I'm with my kids",
+   "kind": "reply"
+  },
+  {
+   "t": -100,
+   "open": "CO01",
+   "from": "Jasmine Vinson",
+   "to": "agency",
+   "text": "no",
+   "kind": "reply"
+  },
+  {
+   "t": -60,
+   "open": null,
+   "from": "Rosa Hollis",
+   "to": "agency",
+   "text": "Not feeling well. Going to urgent care. I won't make my shift with Mrs. Easler at 8 am",
+   "kind": "inbound"
+  },
+  {
+   "t": -60,
+   "open": null,
+   "from": "agent",
+   "to": "Rosa Hollis",
+   "text": "Thanks for letting us know, Rosa. We will find coverage for Mrs. Easler Mon 8 am. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": -60,
+   "open": "CO09",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mrs. Easler Mon 8:00 AM to 12:00 PM. 2 can cover. Best: Jasmine 23.6 min; Teresa 25.8 min.",
+   "kind": "system"
+  },
+  {
+   "t": -60,
+   "open": "CO09",
+   "from": "agent",
+   "to": "log",
+   "text": "Quiet hours: offers start at Mon 5:30 AM.",
+   "kind": "system"
+  },
+  {
+   "t": 330,
+   "open": "CO09",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Hi Jasmine, can you cover Mrs. Easler Mon 8 am to 12 pm? About 24 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 330,
+   "open": "CO09",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "Hi Teresa, can you cover Mrs. Easler Mon 8 am to 12 pm? About 26 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 339,
+   "open": "CO09",
+   "from": "Jasmine Vinson",
+   "to": "agency",
+   "text": "not this time",
+   "kind": "reply"
+  },
+  {
+   "t": 339,
+   "open": "CO09",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 380,
+   "open": "CO09",
+   "from": "Teresa Morrow",
+   "to": "agency",
+   "text": "Sí, yo lo cubro",
+   "kind": "reply"
+  },
+  {
+   "t": 380,
+   "open": "CO09",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "You're booked: Mrs. Easler Mon 8 am to 12 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 381,
+   "open": "CO09",
+   "from": "agent",
+   "to": "Tonya Easler (wife)",
+   "text": "Hi Tonya, a quick schedule update: Teresa will be covering Mrs. Easler's visit on Monday, Dec 7, from 8 am to 12 pm. This will be Teresa's first visit with her. Please call us with any questions. Thank you! - the office",
+   "kind": "family"
+  },
+  {
+   "t": 2310,
+   "open": null,
+   "from": "Darnell Bagwell",
+   "to": "agency",
+   "text": "Car wont start again. not gonna be able to do my 4 pm Tue. im sorry",
+   "kind": "inbound"
+  },
+  {
+   "t": 2310,
+   "open": null,
+   "from": "agent",
+   "to": "Darnell Bagwell",
+   "text": "Thanks for letting us know, Darnell. We will find coverage for Mr. Burnett Tue 4 pm. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 2310,
+   "open": "CO02",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mr. Burnett Tue 4:00 PM to 8:00 PM. 8 can cover. Best: Jasmine 13.9 min; Marcus 15.4 min; Lucia 15.7 min; Gabriela 23.8 min; Andre 34.2 min.",
+   "kind": "system"
+  },
+  {
+   "t": 2310,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Hi Jasmine, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 14 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2310,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Marcus Sarratt",
+   "text": "Hi Marcus, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 15 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2310,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Lucia Ellison",
+   "text": "Hi Lucia, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 16 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2310,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "Hi Gabriela, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 24 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2310,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Andre Tolleson",
+   "text": "Hi Andre, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 34 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2320,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Hi Brenda, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 34 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2320,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Rosa Hollis",
+   "text": "Hi Rosa, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 36 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2320,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Hi Latoya, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 41 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "Marcus Sarratt",
+   "to": "agency",
+   "text": "Can do it if 4:30 pm is ok",
+   "kind": "reply"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Marcus Sarratt",
+   "text": "You're booked: Mr. Burnett Tue 4:30 pm to 8 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Lucia Ellison",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Rosa Hollis",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Andre Tolleson",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2324,
+   "open": "CO02",
+   "from": "Brenda Dorsey",
+   "to": "agency",
+   "text": "Wish I could but no",
+   "kind": "reply"
+  },
+  {
+   "t": 2325,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Dale Burnett (granddaughter)",
+   "text": "Hi Dale, a quick update for your grandfather's visit on Tue Dec 8: Marcus will be covering, arriving at 4:30 pm (30 minutes later than usual) and staying until 8 pm. This will be his first visit with Mr. Burnett. Please reach out with any questions. - the office",
+   "kind": "family"
+  },
+  {
+   "t": 2342,
+   "open": "CO02",
+   "from": "Rosa Hollis",
+   "to": "agency",
+   "text": "Yes ma'am I can go",
+   "kind": "reply"
+  },
+  {
+   "t": 2342,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Rosa Hollis",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2342,
+   "open": "CO02",
+   "from": "Latoya Ivey",
+   "to": "agency",
+   "text": "where is it?",
+   "kind": "reply"
+  },
+  {
+   "t": 2345,
+   "open": "CO02",
+   "from": "Gabriela Kirby",
+   "to": "agency",
+   "text": "No puedo mañana, lo siento",
+   "kind": "reply"
+  },
+  {
+   "t": 2360,
+   "open": "CO02",
+   "from": "Jasmine Vinson",
+   "to": "agency",
+   "text": "ok send me the address",
+   "kind": "reply"
+  },
+  {
+   "t": 2360,
+   "open": "CO02",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2360,
+   "open": "CO02",
+   "from": "Lucia Ellison",
+   "to": "agency",
+   "text": "No puedo mañana, lo siento",
+   "kind": "reply"
+  },
+  {
+   "t": 2490,
+   "open": null,
+   "from": "Monique Lowry",
+   "to": "agency",
+   "text": "cant make Mr. Sims tonight, my babysitter canceled",
+   "kind": "inbound"
+  },
+  {
+   "t": 2490,
+   "open": null,
+   "from": "agent",
+   "to": "Monique Lowry",
+   "text": "Thanks for letting us know, Monique. We will find coverage for Mr. Sims Tue 8 pm. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 2490,
+   "open": "CO06",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mr. Sims Tue 8:00 PM to 8:00 AM. 4 can cover. Best: Brenda 21.1 min; Jasmine 27.6 min; Rosa 28.6 min; Teresa 29.6 min.",
+   "kind": "system"
+  },
+  {
+   "t": 2490,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Hi Brenda, can you cover Mr. Sims Tue 8 pm to 8 am? About 21 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2490,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Hi Jasmine, can you cover Mr. Sims Tue 8 pm to 8 am? About 28 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2490,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Rosa Hollis",
+   "text": "Hi Rosa, can you cover Mr. Sims Tue 8 pm to 8 am? About 29 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2490,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "Hi Teresa, can you cover Mr. Sims Tue 8 pm to 8 am? About 30 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 2494,
+   "open": "CO06",
+   "from": "Teresa Morrow",
+   "to": "agency",
+   "text": "I can but I can't get there till 8:30 pm",
+   "kind": "reply"
+  },
+  {
+   "t": 2494,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "You're booked: Mr. Sims Tue 8:30 pm to 8 am. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 2494,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2494,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Rosa Hollis",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2494,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2495,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Donna Sims (wife)",
+   "text": "Hi Donna, a quick schedule update for Mr. Sims: on Tue Dec 8, Teresa will be covering the overnight visit. She'll arrive at 8:30 pm, 30 minutes later than usual, and stay until 8 am. It will be her first visit with him. Thank you! - the office",
+   "kind": "family"
+  },
+  {
+   "t": 2540,
+   "open": "CO06",
+   "from": "Jasmine Vinson",
+   "to": "agency",
+   "text": "Can do it if 8:30 pm is ok",
+   "kind": "reply"
+  },
+  {
+   "t": 2540,
+   "open": "CO06",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 2540,
+   "open": "CO06",
+   "from": "Rosa Hollis",
+   "to": "agency",
+   "text": "¿Dónde es?",
+   "kind": "reply"
+  },
+  {
+   "t": 2760,
+   "open": null,
+   "from": "Marcus Sarratt",
+   "to": "agency",
+   "text": "I have been throwing up all evening, I can't come in tomorrow",
+   "kind": "inbound"
+  },
+  {
+   "t": 2760,
+   "open": null,
+   "from": "agent",
+   "to": "Marcus Sarratt",
+   "text": "Thanks for letting us know, Marcus. We will find coverage for Mr. Lyles Wed 12 pm, Mr. Lyles Wed 5 pm. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 2760,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mr. Lyles Wed 12:00 PM to 4:00 PM. 9 can cover. Best: Jasmine 14.1 min; Brenda 16.5 min; Yolanda 17.6 min; Paula 20.7 min; Latoya 22.6 min.",
+   "kind": "system"
+  },
+  {
+   "t": 2760,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "log",
+   "text": "Quiet hours: offers start at Wed 5:30 AM.",
+   "kind": "system"
+  },
+  {
+   "t": 2760,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mr. Lyles Wed 5:00 PM to 9:00 PM. 5 can cover. Best: Brenda 16.5 min; Keisha 19.3 min; Latoya 21.1 min; Andre 23.2 min; Kayla 26.4 min.",
+   "kind": "system"
+  },
+  {
+   "t": 2760,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "log",
+   "text": "Quiet hours: offers start at Wed 5:30 AM.",
+   "kind": "system"
+  },
+  {
+   "t": 3180,
+   "open": null,
+   "from": "Veronica Yarbrough",
+   "to": "agency",
+   "text": "This is Veronica, I fell on the steps and my ankle is swollen. Can't do Mrs. Bobo Wed",
+   "kind": "inbound"
+  },
+  {
+   "t": 3180,
+   "open": null,
+   "from": "agent",
+   "to": "Veronica Yarbrough",
+   "text": "Thanks for letting us know, Veronica. We will find coverage for Mrs. Bobo Wed 12 pm. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 3180,
+   "open": "CO05",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mrs. Bobo Wed 12:00 PM to 4:00 PM. 8 can cover. Best: Paula 22.2 min; Yolanda 25.5 min; Brenda 25.6 min; Latoya 28.3 min; Jasmine 31.2 min.",
+   "kind": "system"
+  },
+  {
+   "t": 3180,
+   "open": "CO05",
+   "from": "agent",
+   "to": "log",
+   "text": "Quiet hours: offers start at Wed 5:30 AM.",
+   "kind": "system"
+  },
+  {
+   "t": 3210,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Hi Jasmine, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 14 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Hi Brenda, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 16 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Yolanda Pruitt",
+   "text": "Hi Yolanda, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 18 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Hi Brenda, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 16 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Keisha Brice",
+   "text": "Hi Keisha, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 19 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Hi Latoya, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 21 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Paula Upton",
+   "text": "Hi Paula, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 22 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Yolanda Pruitt",
+   "text": "Hi Yolanda, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 26 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3210,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Hi Brenda, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 26 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3216,
+   "open": "CO05",
+   "from": "Brenda Dorsey",
+   "to": "agency",
+   "text": "not this time",
+   "kind": "reply"
+  },
+  {
+   "t": 3216,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 3225,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Paula Upton",
+   "text": "Hi Paula, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 21 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3225,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Hi Latoya, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 23 min after Mr. Blackwell. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3225,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Andre Tolleson",
+   "text": "Hi Andre, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 23 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3225,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Andre Tolleson",
+   "text": "Hi Andre, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 23 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3225,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Kayla Zimmerman",
+   "text": "Hi Kayla, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 26 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3225,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Hi Latoya, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 28 min after Mr. Blackwell. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3225,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Hi Jasmine, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 31 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3225,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Keisha Brice",
+   "text": "Hi Keisha, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 36 min after Mr. Petty. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3227,
+   "open": "CO04a",
+   "from": "Latoya Ivey",
+   "to": "agency",
+   "text": "where is it?",
+   "kind": "reply"
+  },
+  {
+   "t": 3228,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Wed 12 pm to 4 pm (4 hours), about 23 min after Mr. Blackwell. Can you take it?",
+   "kind": "text"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "Andre Tolleson",
+   "to": "agency",
+   "text": "ok send me the address",
+   "kind": "reply"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Andre Tolleson",
+   "text": "You're booked: Mr. Lyles Wed 12 pm to 4 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Yolanda Pruitt",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Paula Upton",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "Latoya Ivey",
+   "to": "agency",
+   "text": "ok I'll take it",
+   "kind": "reply"
+  },
+  {
+   "t": 3231,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3232,
+   "open": "CO04a",
+   "from": "agent",
+   "to": "Pam Lyles (wife)",
+   "text": "Hi Pam, a quick schedule update: Andre will be visiting Mr. Lyles this Wednesday, Dec 9, from 12 pm to 4 pm. This will be Andre's first visit with him. Please call us with any questions. Thank you! - the office",
+   "kind": "family"
+  },
+  {
+   "t": 3239,
+   "open": "CO04a",
+   "from": "Paula Upton",
+   "to": "agency",
+   "text": "Wish I could but no",
+   "kind": "reply"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "Andre Tolleson",
+   "to": "agency",
+   "text": "I can do that one",
+   "kind": "reply"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Andre Tolleson",
+   "text": "You're booked: Mr. Lyles Wed 5 pm to 9 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Keisha Brice",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Brenda Dorsey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Kayla Zimmerman",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "Kayla Zimmerman",
+   "to": "agency",
+   "text": "only if I can start at 6:30 pm",
+   "kind": "reply"
+  },
+  {
+   "t": 3239,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Kayla Zimmerman",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3240,
+   "open": "CO04b",
+   "from": "agent",
+   "to": "Pam Lyles (wife)",
+   "text": "Hi Pam, a quick schedule update for Mr. Lyles: Andre will be covering his visit on Wednesday, Dec 9, from 5 pm to 9 pm. This will be Andre's first visit with him. Please call us with any questions. Thank you! - the office",
+   "kind": "family"
+  },
+  {
+   "t": 3240,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Hi Tamika, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 42 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3240,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Angela Quarles",
+   "text": "Hi Angela, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 43 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 3244,
+   "open": "CO05",
+   "from": "Tamika Cannon",
+   "to": "agency",
+   "text": "how long is the shift?",
+   "kind": "reply"
+  },
+  {
+   "t": 3244,
+   "open": "CO05",
+   "from": "Angela Quarles",
+   "to": "agency",
+   "text": "Sorry I'm out of town",
+   "kind": "reply"
+  },
+  {
+   "t": 3244,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Angela Quarles",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 3245,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Wed 12 pm to 4 pm (4 hours), about 42 min from home. Can you take it?",
+   "kind": "text"
+  },
+  {
+   "t": 3247,
+   "open": "CO05",
+   "from": "Jasmine Vinson",
+   "to": "agency",
+   "text": "Yes ma'am I can go",
+   "kind": "reply"
+  },
+  {
+   "t": 3247,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Jasmine Vinson",
+   "text": "You're booked: Mrs. Bobo Wed 12 pm to 4 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 3247,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Keisha Brice",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3247,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3247,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Latoya Ivey",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3247,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Yolanda Pruitt",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3247,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Paula Upton",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 3248,
+   "open": "CO05",
+   "from": "agent",
+   "to": "Dale Bobo (wife)",
+   "text": "Hi Dale, a quick schedule update: Jasmine will be with Mrs. Bobo this Wednesday, Dec 9, from 12 pm to 4 pm. It will be her first visit, and we'll make sure she's ready. Please call us with any questions. - the office",
+   "kind": "family"
+  },
+  {
+   "t": 3248,
+   "open": "CO05",
+   "from": "Tamika Cannon",
+   "to": "agency",
+   "text": "too far for me, sorry",
+   "kind": "reply"
+  },
+  {
+   "t": 3260,
+   "open": "CO04a",
+   "from": "Yolanda Pruitt",
+   "to": "agency",
+   "text": "no",
+   "kind": "reply"
+  },
+  {
+   "t": 3260,
+   "open": "CO04b",
+   "from": "Latoya Ivey",
+   "to": "agency",
+   "text": "no",
+   "kind": "reply"
+  },
+  {
+   "t": 3260,
+   "open": "CO05",
+   "from": "Paula Upton",
+   "to": "agency",
+   "text": "call me",
+   "kind": "reply"
+  },
+  {
+   "t": 3260,
+   "open": "CO05",
+   "from": "Keisha Brice",
+   "to": "agency",
+   "text": "Sorry I'm out of town",
+   "kind": "reply"
+  },
+  {
+   "t": 3275,
+   "open": "CO05",
+   "from": "Latoya Ivey",
+   "to": "agency",
+   "text": "Sorry I'm out of town",
+   "kind": "reply"
+  },
+  {
+   "t": 5250,
+   "open": null,
+   "from": "Sonia Cash",
+   "to": "agency",
+   "text": "Sonia here. Family emergency out of town, I need to miss Thu. Very sorry to do this",
+   "kind": "inbound"
+  },
+  {
+   "t": 5250,
+   "open": null,
+   "from": "agent",
+   "to": "Sonia Cash",
+   "text": "Thanks for letting us know, Sonia. We will find coverage for Mrs. Hernandez Thu 5 pm. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 5250,
+   "open": "CO07",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mrs. Hernandez Thu 5:00 PM to 9:00 PM. 0 can cover. Best: .",
+   "kind": "system"
+  },
+  {
+   "t": 5250,
+   "open": "CO07",
+   "from": "agent",
+   "to": "on-call",
+   "text": "Still open (no one left to ask): Mrs. Hernandez Thu 5:00 PM. Asked 0, no yes yet. I will keep the offers open and tell you if someone says yes.",
+   "kind": "escalate"
+  },
+  {
+   "t": 5640,
+   "open": null,
+   "from": "Lucia Ellison",
+   "to": "agency",
+   "text": "Buenas noches, soy Lucia. Mañana no puedo ir con Mrs. Gonzalez, tengo que llevar a mi mamá al hospital. Lo siento mucho.",
+   "kind": "inbound"
+  },
+  {
+   "t": 5640,
+   "open": null,
+   "from": "agent",
+   "to": "Lucia Ellison",
+   "text": "Gracias por avisar, Lucia. Buscamos quien cubra: Mrs. Gonzalez Fri 5 pm. Cuídese.",
+   "kind": "text"
+  },
+  {
+   "t": 5640,
+   "open": "CO03",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mrs. Gonzalez Fri 5:00 PM to 9:00 PM. 1 can cover. Best: Carmen 19.2 min knows client.",
+   "kind": "system"
+  },
+  {
+   "t": 5640,
+   "open": "CO03",
+   "from": "agent",
+   "to": "log",
+   "text": "Quiet hours: offers start at Fri 5:30 AM.",
+   "kind": "system"
+  },
+  {
+   "t": 6090,
+   "open": "CO03",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Hi Carmen, can you cover Mrs. Gonzalez Fri 5 pm to 9 pm? About 19 min after Mr. Lyles. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 6104,
+   "open": "CO03",
+   "from": "Carmen Nesbitt",
+   "to": "agency",
+   "text": "No puedo mañana, lo siento",
+   "kind": "reply"
+  },
+  {
+   "t": 6104,
+   "open": "CO03",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 6104,
+   "open": "CO03",
+   "from": "agent",
+   "to": "on-call",
+   "text": "Still open (no one left to ask): Mrs. Gonzalez Fri 5:00 PM. Asked 1, no yes yet. I will keep the offers open and tell you if someone says yes.",
+   "kind": "escalate"
+  },
+  {
+   "t": 7140,
+   "open": null,
+   "from": "Denise Gaines",
+   "to": "agency",
+   "text": "Hi, sorry so late. my daughter's daycare closed tomorrow, I can't do Mrs. Bishop in the morning",
+   "kind": "inbound"
+  },
+  {
+   "t": 7140,
+   "open": null,
+   "from": "agent",
+   "to": "Denise Gaines",
+   "text": "Thanks for letting us know, Denise. We will find coverage for Mrs. Bishop Sat 8 am. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 7140,
+   "open": "CO10",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mrs. Bishop Sat 8:00 AM to 12:00 PM. 4 can cover. Best: Crystal 5.4 min knows client; Carmen 12.5 min; Veronica 22.5 min; Tamika 33.2 min.",
+   "kind": "system"
+  },
+  {
+   "t": 7140,
+   "open": "CO10",
+   "from": "agent",
+   "to": "log",
+   "text": "Quiet hours: offers start at Sat 5:30 AM.",
+   "kind": "system"
+  },
+  {
+   "t": 7530,
+   "open": "CO10",
+   "from": "agent",
+   "to": "Crystal Jeter",
+   "text": "Hi Crystal, can you cover Mrs. Bishop Sat 8 am to 12 pm? About 5 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7530,
+   "open": "CO10",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Hi Carmen, can you cover Mrs. Bishop Sat 8 am to 12 pm? About 12 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7530,
+   "open": "CO10",
+   "from": "agent",
+   "to": "Veronica Yarbrough",
+   "text": "Hi Veronica, can you cover Mrs. Bishop Sat 8 am to 12 pm? About 22 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7530,
+   "open": "CO10",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Hi Tamika, can you cover Mrs. Bishop Sat 8 am to 12 pm? About 33 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7539,
+   "open": "CO10",
+   "from": "Tamika Cannon",
+   "to": "agency",
+   "text": "no",
+   "kind": "reply"
+  },
+  {
+   "t": 7539,
+   "open": "CO10",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 7544,
+   "open": "CO10",
+   "from": "Carmen Nesbitt",
+   "to": "agency",
+   "text": "call me",
+   "kind": "reply"
+  },
+  {
+   "t": 7545,
+   "open": "CO10",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Just to confirm, can you take it? Reply YES or NO.",
+   "kind": "text"
+  },
+  {
+   "t": 7557,
+   "open": "CO10",
+   "from": "Carmen Nesbitt",
+   "to": "agency",
+   "text": "can't, sorry",
+   "kind": "reply"
+  },
+  {
+   "t": 7557,
+   "open": "CO10",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 7590,
+   "open": null,
+   "from": "Erica Waldrop",
+   "to": "agency",
+   "text": "Power is out and the road by my house is flooded, I can't get out for my 9 am",
+   "kind": "inbound"
+  },
+  {
+   "t": 7590,
+   "open": null,
+   "from": "agent",
+   "to": "Erica Waldrop",
+   "text": "Thanks for letting us know, Erica. We will find coverage for Mrs. Wingo Sat 9 am. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 7590,
+   "open": "CO11",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mrs. Wingo Sat 9:00 AM to 1:00 PM. 10 can cover. Best: Veronica 8.9 min knows client; Denise 19.4 min; Crystal 22.6 min; Carmen 29.2 min; Brittany 32.1 min.",
+   "kind": "system"
+  },
+  {
+   "t": 7590,
+   "open": "CO10",
+   "from": "agent",
+   "to": "on-call",
+   "text": "Still open (90 minutes before the visit): Mrs. Bishop Sat 8:00 AM. Asked 4, no yes yet. I will keep the offers open and tell you if someone says yes.",
+   "kind": "escalate"
+  },
+  {
+   "t": 7590,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Veronica Yarbrough",
+   "text": "Hi Veronica, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 9 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7590,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Denise Gaines",
+   "text": "Hi Denise, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 19 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7590,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Crystal Jeter",
+   "text": "Hi Crystal, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 23 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7590,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Hi Carmen, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 29 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7590,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Brittany Gossett",
+   "text": "Hi Brittany, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 32 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7600,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "Hi Teresa, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 40 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7600,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Ashley Foster",
+   "text": "Hi Ashley, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 41 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7600,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "Hi Gabriela, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 43 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7600,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Monique Lowry",
+   "text": "Hi Monique, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 45 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7600,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Hi Tamika, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 49 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 7604,
+   "open": "CO11",
+   "from": "Teresa Morrow",
+   "to": "agency",
+   "text": "I could come at 10:30 am but not before",
+   "kind": "reply"
+  },
+  {
+   "t": 7604,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "Thanks Teresa. We need someone by 9 am, so I will check with others first and come back to you.",
+   "kind": "text"
+  },
+  {
+   "t": 7612,
+   "open": "CO11",
+   "from": "Denise Gaines",
+   "to": "agency",
+   "text": "only if I can start at 10:30 am",
+   "kind": "reply"
+  },
+  {
+   "t": 7612,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Denise Gaines",
+   "text": "Thanks Denise. We need someone by 9 am, so I will check with others first and come back to you.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "Gabriela Kirby",
+   "to": "agency",
+   "text": "Sí, yo lo cubro",
+   "kind": "reply"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "You're booked: Mrs. Wingo Sat 9 am to 1 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Ashley Foster",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Crystal Jeter",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Monique Lowry",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Veronica Yarbrough",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Brittany Gossett",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 7622,
+   "open": "CO11",
+   "from": "Monique Lowry",
+   "to": "agency",
+   "text": "how long is the shift?",
+   "kind": "reply"
+  },
+  {
+   "t": 7623,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Pam Wingo (son)",
+   "text": "Hi Pam, a quick schedule update for your mom: Gabriela will be with Mrs. Wingo this Saturday, Dec 12, from 9 am to 1 pm. It will be her first visit, and she's looking forward to meeting her. Please reach out with any questions. - the office",
+   "kind": "family"
+  },
+  {
+   "t": 7625,
+   "open": "CO11",
+   "from": "Veronica Yarbrough",
+   "to": "agency",
+   "text": "No puedo mañana, lo siento",
+   "kind": "reply"
+  },
+  {
+   "t": 7625,
+   "open": "CO11",
+   "from": "Brittany Gossett",
+   "to": "agency",
+   "text": "Let me check with my husband and get back to you",
+   "kind": "reply"
+  },
+  {
+   "t": 7640,
+   "open": "CO11",
+   "from": "Carmen Nesbitt",
+   "to": "agency",
+   "text": "I can do that one",
+   "kind": "reply"
+  },
+  {
+   "t": 7640,
+   "open": "CO11",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8700,
+   "open": null,
+   "from": "Destiny Rhyne",
+   "to": "agency",
+   "text": "Destiny - my grandmother passed this morning and I have to drive to Columbia. Can't work Mr. Vaughn today",
+   "kind": "inbound"
+  },
+  {
+   "t": 8700,
+   "open": null,
+   "from": "agent",
+   "to": "Destiny Rhyne",
+   "text": "Thanks for letting us know, Destiny. We will find coverage for Mr. Vaughn Sun 8 am. Take care.",
+   "kind": "text"
+  },
+  {
+   "t": 8700,
+   "open": "CO12",
+   "from": "agent",
+   "to": "log",
+   "text": "Open: Mr. Vaughn Sun 8:00 AM to 12:00 PM. 10 can cover. Best: Paula 14.7 min; Crystal 16 min; Shanice 21.2 min; Carmen 22.6 min; Brittany 27.5 min.",
+   "kind": "system"
+  },
+  {
+   "t": 8700,
+   "open": "CO12",
+   "from": "agent",
+   "to": "log",
+   "text": "Quiet hours: offers start at Sun 5:30 AM.",
+   "kind": "system"
+  },
+  {
+   "t": 8970,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Paula Upton",
+   "text": "Hi Paula, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 15 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8970,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Crystal Jeter",
+   "text": "Hi Crystal, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 16 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8970,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Shanice Mabry",
+   "text": "Hi Shanice, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 21 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8970,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "Hi Carmen, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 23 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8970,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Brittany Gossett",
+   "text": "Hi Brittany, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 28 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8972,
+   "open": "CO12",
+   "from": "Crystal Jeter",
+   "to": "agency",
+   "text": "No sorry",
+   "kind": "reply"
+  },
+  {
+   "t": 8972,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Crystal Jeter",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 8972,
+   "open": "CO12",
+   "from": "Carmen Nesbitt",
+   "to": "agency",
+   "text": "No sorry",
+   "kind": "reply"
+  },
+  {
+   "t": 8972,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Carmen Nesbitt",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 8974,
+   "open": "CO12",
+   "from": "Shanice Mabry",
+   "to": "agency",
+   "text": "Wish I could but no",
+   "kind": "reply"
+  },
+  {
+   "t": 8974,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Shanice Mabry",
+   "text": "No problem, thank you.",
+   "kind": "text"
+  },
+  {
+   "t": 8980,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "Hi Teresa, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 36 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8980,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Darnell Bagwell",
+   "text": "Hi Darnell, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 37 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8980,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "Hi Gabriela, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 39 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8980,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Monique Lowry",
+   "text": "Hi Monique, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 41 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8980,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Hi Tamika, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 41 min from home. Reply YES or NO.",
+   "kind": "offer"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "Teresa Morrow",
+   "to": "agency",
+   "text": "Sí, yo lo cubro",
+   "kind": "reply"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Teresa Morrow",
+   "text": "You're booked: Mr. Vaughn Sun 8 am to 12 pm. Address and care notes are in the app. Thank you!",
+   "kind": "booked"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Tamika Cannon",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Gabriela Kirby",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Monique Lowry",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Paula Upton",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Darnell Bagwell",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Brittany Gossett",
+   "text": "Thanks, this one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "Monique Lowry",
+   "to": "agency",
+   "text": "I could come at 9:30 am but not before",
+   "kind": "reply"
+  },
+  {
+   "t": 8982,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Monique Lowry",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8983,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Sharon Vaughn (granddaughter)",
+   "text": "Hi Sharon, Teresa will be with Mr. Vaughn at 8 am. - the office",
+   "kind": "family"
+  },
+  {
+   "t": 8984,
+   "open": "CO12",
+   "from": "Darnell Bagwell",
+   "to": "agency",
+   "text": "Yes ma'am I can go",
+   "kind": "reply"
+  },
+  {
+   "t": 8984,
+   "open": "CO12",
+   "from": "agent",
+   "to": "Darnell Bagwell",
+   "text": "Thank you! That one is covered now.",
+   "kind": "text"
+  },
+  {
+   "t": 8984,
+   "open": "CO12",
+   "from": "Tamika Cannon",
+   "to": "agency",
+   "text": "no",
+   "kind": "reply"
+  },
+  {
+   "t": 9005,
+   "open": "CO12",
+   "from": "Paula Upton",
+   "to": "agency",
+   "text": "👍",
+   "kind": "reply"
+  },
+  {
+   "t": 9020,
+   "open": "CO12",
+   "from": "Brittany Gossett",
+   "to": "agency",
+   "text": "where is it?",
+   "kind": "reply"
+  }
+ ],
+ "checks": {
+  "callout_ids_rejected": 0,
+  "reply_rechecked": 0,
+  "family_text_fallback": 1,
+  "double_booking_prevented": 0
+ },
+ "reads": [
+  [
+   "callout",
+   [
+    "S059"
+   ],
+   [
+    "S059"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "unclear"
+   },
+   {
+    "intent": "unclear",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "unclear"
+   },
+   {
+    "intent": "unclear",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S006"
+   ],
+   [
+    "S006"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S056"
+   ],
+   [
+    "S056"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S016"
+   ],
+   [
+    "S016"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "counter",
+    "arrive": 2430
+   },
+   {
+    "intent": "counter",
+    "arrive_time": "4:30 PM"
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "question"
+   },
+   {
+    "intent": "question",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S042"
+   ],
+   [
+    "S042"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "counter",
+    "arrive": 2670
+   },
+   {
+    "intent": "counter",
+    "arrive_time": "8:30 PM"
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "counter",
+    "arrive": 2670
+   },
+   {
+    "intent": "counter",
+    "arrive_time": "8:30 PM"
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "question"
+   },
+   {
+    "intent": "question",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S075",
+    "S076"
+   ],
+   [
+    "S075",
+    "S076"
+   ]
+  ],
+  [
+   "callout",
+   [
+    "S071"
+   ],
+   [
+    "S071"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "question"
+   },
+   {
+    "intent": "question",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "counter",
+    "arrive": 3990
+   },
+   {
+    "intent": "counter",
+    "arrive_time": "6:30 PM"
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "question"
+   },
+   {
+    "intent": "question",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "unclear"
+   },
+   {
+    "intent": "unclear",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S114"
+   ],
+   [
+    "S114"
+   ]
+  ],
+  [
+   "callout",
+   [
+    "S040"
+   ],
+   [
+    "S040"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S027"
+   ],
+   [
+    "S027"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "unclear"
+   },
+   {
+    "intent": "unclear",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S099"
+   ],
+   [
+    "S099"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "counter",
+    "arrive": 7830
+   },
+   {
+    "intent": "counter",
+    "arrive_time": "10:30 AM"
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "counter",
+    "arrive": 7830
+   },
+   {
+    "intent": "counter",
+    "arrive_time": "10:30 AM"
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "question"
+   },
+   {
+    "intent": "question",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "unclear"
+   },
+   {
+    "intent": "unclear",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "callout",
+   [
+    "S157"
+   ],
+   [
+    "S157"
+   ]
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "counter",
+    "arrive": 9210
+   },
+   {
+    "intent": "counter",
+    "arrive_time": "9:30 AM"
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "accept"
+   },
+   {
+    "intent": "accept",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "decline"
+   },
+   {
+    "intent": "decline",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "unclear"
+   },
+   {
+    "intent": "unclear",
+    "arrive_time": ""
+   }
+  ],
+  [
+   "reply",
+   {
+    "intent": "question"
+   },
+   {
+    "intent": "question",
+    "arrive_time": ""
+   }
+  ]
+ ],
+ "usage": {
+  "calls": 80,
+  "cost_usd": 0.2291,
+  "median_latency_s": 1.29,
+  "model": "claude-opus-5-5"
+ }
+}

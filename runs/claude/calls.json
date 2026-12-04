@@ -1,0 +1,909 @@
+{
+ "593b1318cb9ce75f": {
+  "kind": "callout",
+  "input": "Current time: Sun 8:30 PM\nCaregiver: Carmen Nesbitt\nTheir visits in the next 36 hours:\n- S059 | Mon 9:00 AM to 1:00 PM | Mrs. Pace\n- S037 | Mon 5:00 PM to 9:00 PM | Mrs. Gonzalez\n\nText: Hola, no voy a poder trabajar mañana en la mañana, estoy enferma. Perdón",
+  "out": {
+   "shift_ids": [
+    "S059"
+   ],
+   "confident": true,
+   "language": "es"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.34,
+  "cost_usd": 0.00321
+ },
+ "38b564d395f9fcea": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Brittany, can you cover Mrs. Pace Mon 9 am to 1 pm? About 18 min from home. Reply YES or NO.\nReply: 👍",
+  "out": {
+   "intent": "unclear",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.95,
+  "cost_usd": 0.00253
+ },
+ "26a9cba3f7828406": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Brittany, can you cover Mrs. Pace Mon 9 am to 1 pm? About 18 min from home. Reply YES or NO. Just to confirm, can you take it? Reply YES or NO.\nReply: can't, sorry",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.03,
+  "cost_usd": 0.0026
+ },
+ "a51e4accb1a17e8a": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Gabriela, can you cover Mrs. Pace Mon 9 am to 1 pm? About 30 min from home. Reply YES or NO.\nReply: call me",
+  "out": {
+   "intent": "unclear",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.29,
+  "cost_usd": 0.00253
+ },
+ "d4567ebf18fa1515": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Sonia, can you cover Mrs. Pace Mon 9 am to 1 pm? About 20 min from home. Reply YES or NO.\nReply: not this time",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.06,
+  "cost_usd": 0.00251
+ },
+ "4af1ce5e8e92e3f4": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Teresa, can you cover Mrs. Pace Mon 9 am to 1 pm? About 27 min from home. Reply YES or NO.\nReply: No puedo mañana, lo siento",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.57,
+  "cost_usd": 0.00254
+ },
+ "6e0d1b2e8e5fe272": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Gabriela, can you cover Mrs. Pace Mon 9 am to 1 pm? About 30 min from home. Reply YES or NO. Just to confirm, can you take it? Reply YES or NO.\nReply: ok yes I can do it",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.4,
+  "cost_usd": 0.00262
+ },
+ "6c9bc769ae7a112e": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Donna (husband of Mrs. Pace)\nVisit: Mon Dec 7, 9 am to 1 pm\nCovering caregiver: Gabriela\nHas Gabriela visited Mrs. Pace before: no",
+  "out": {
+   "text": "Hi Donna, a quick schedule update: Gabriela will be covering Mrs. Pace's visit on Monday, Dec 7, from 9 am to 1 pm. This will be her first visit with Mrs. Pace, and she's looking forward to meeting you both. Please call us with any questions. - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 3.11,
+  "cost_usd": 0.00497
+ },
+ "aadc857b1cb853f4": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Jasmine, can you cover Mrs. Pace Mon 9 am to 1 pm? About 25 min from home. Reply YES or NO.\nReply: Wish I could but no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.22,
+  "cost_usd": 0.00253
+ },
+ "df30700c1e7810fe": {
+  "kind": "callout",
+  "input": "Current time: Sun 9:30 PM\nCaregiver: Crystal Jeter\nTheir visits in the next 36 hours:\n- S006 | Mon 7:00 AM to 11:00 AM | Mr. Petty\n- S069 | Mon 12:00 PM to 4:00 PM | Mrs. Bobo\n- S001 | Mon 5:00 PM to 9:00 PM | Mrs. Howard\n\nText: hey its Crystal. my son has a fever and I cant leave him, I wont make it to Mr. Petty tomorrow at 7 am. so sorry",
+  "out": {
+   "shift_ids": [
+    "S006"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.39,
+  "cost_usd": 0.00338
+ },
+ "c01b9c3deeb9df71": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Latoya, can you cover Mr. Petty Mon 7 am to 11 am? About 42 min from home. Reply YES or NO.\nReply: Yes ma'am I can go",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.16,
+  "cost_usd": 0.00253
+ },
+ "9a087978ad56101f": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Pam (husband of Mr. Petty)\nVisit: Mon Dec 7, 7 am to 11 am\nCovering caregiver: Latoya\nHas Latoya visited Mr. Petty before: no",
+  "out": {
+   "text": "Hi Pam, a quick schedule update: Latoya will be covering Mr. Petty's visit on Monday, Dec 7, from 7 am to 11 am. This will be her first visit with him. Please call us with any questions. Thank you! - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.43,
+  "cost_usd": 0.00441
+ },
+ "668ea094e45e7ea4": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Sonia, can you cover Mr. Petty Mon 7 am to 11 am? About 49 min from home. Reply YES or NO.\nReply: Can't, I'm with my kids",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 0.93,
+  "cost_usd": 0.00253
+ },
+ "d5fd24862a520af3": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Jasmine, can you cover Mr. Petty Mon 7 am to 11 am? About 55 min from home. Reply YES or NO.\nReply: no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.16,
+  "cost_usd": 0.0025
+ },
+ "1fa02ee8321978d2": {
+  "kind": "callout",
+  "input": "Current time: Sun 11:00 PM\nCaregiver: Rosa Hollis\nTheir visits in the next 36 hours:\n- S056 | Mon 8:00 AM to 12:00 PM | Mrs. Easler\n\nText: Not feeling well. Going to urgent care. I won't make my shift with Mrs. Easler at 8 am",
+  "out": {
+   "shift_ids": [
+    "S056"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.32,
+  "cost_usd": 0.00306
+ },
+ "5824d0e32cdf3e79": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Jasmine, can you cover Mrs. Easler Mon 8 am to 12 pm? About 24 min from home. Reply YES or NO.\nReply: not this time",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.3,
+  "cost_usd": 0.00251
+ },
+ "e9e6f28a65e4fc1a": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Teresa, can you cover Mrs. Easler Mon 8 am to 12 pm? About 26 min from home. Reply YES or NO.\nReply: Sí, yo lo cubro",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.04,
+  "cost_usd": 0.00254
+ },
+ "4f340101f6896167": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Tonya (wife of Mrs. Easler)\nVisit: Mon Dec 7, 8 am to 12 pm\nCovering caregiver: Teresa\nHas Teresa visited Mrs. Easler before: no",
+  "out": {
+   "text": "Hi Tonya, a quick schedule update: Teresa will be covering Mrs. Easler's visit on Monday, Dec 7, from 8 am to 12 pm. This will be Teresa's first visit with her. Please call us with any questions. Thank you! - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.84,
+  "cost_usd": 0.0035
+ },
+ "ec18f6315a903d09": {
+  "kind": "callout",
+  "input": "Current time: Tue 2:30 PM\nCaregiver: Darnell Bagwell\nTheir visits in the next 36 hours:\n- S016 | Tue 4:00 PM to 8:00 PM | Mr. Burnett\n- S047 | Wed 8:00 AM to 12:00 PM | Mrs. Turner\n- S017 | Wed 4:00 PM to 8:00 PM | Mr. Burnett\n\nText: Car wont start again. not gonna be able to do my 4 pm Tue. im sorry",
+  "out": {
+   "shift_ids": [
+    "S016"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.35,
+  "cost_usd": 0.0033
+ },
+ "471317f12e7ead2a": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Marcus, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 15 min from home. Reply YES or NO.\nReply: Can do it if 4:30 pm is ok",
+  "out": {
+   "intent": "counter",
+   "arrive_time": "4:30 PM"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.27,
+  "cost_usd": 0.0027
+ },
+ "5b8b5ef898d2f0dd": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Dale (granddaughter of Mr. Burnett)\nVisit: Tue Dec 8, 4:30 pm to 8 pm\nCovering caregiver: Marcus\nHas Marcus visited Mr. Burnett before: no\nArrival is 30 minutes after the usual start time.",
+  "out": {
+   "text": "Hi Dale, a quick update for your grandfather's visit on Tue Dec 8: Marcus will be covering, arriving at 4:30 pm (30 minutes later than usual) and staying until 8 pm. This will be his first visit with Mr. Burnett. Please reach out with any questions. - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.11,
+  "cost_usd": 0.00384
+ },
+ "e4f7e4261a9f78f8": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Brenda, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 34 min from home. Reply YES or NO.\nReply: Wish I could but no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.25,
+  "cost_usd": 0.00253
+ },
+ "03535fe7d1172791": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Rosa, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 36 min from home. Reply YES or NO.\nReply: Yes ma'am I can go",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 0.62,
+  "cost_usd": 0.00254
+ },
+ "e9e3f815eff59ca1": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Latoya, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 41 min from home. Reply YES or NO.\nReply: where is it?",
+  "out": {
+   "intent": "question",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.25,
+  "cost_usd": 0.0025
+ },
+ "0d2ebd76acd2d5e4": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Gabriela, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 24 min from home. Reply YES or NO.\nReply: No puedo mañana, lo siento",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.31,
+  "cost_usd": 0.00255
+ },
+ "5110ae1625c9d98d": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Jasmine, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 14 min from home. Reply YES or NO.\nReply: ok send me the address",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.04,
+  "cost_usd": 0.00389
+ },
+ "ed3494fc9e84840b": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Lucia, can you cover Mr. Burnett Tue 4 pm to 8 pm? About 16 min from home. Reply YES or NO.\nReply: No puedo mañana, lo siento",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.34,
+  "cost_usd": 0.00255
+ },
+ "759923064fd7e62f": {
+  "kind": "callout",
+  "input": "Current time: Tue 5:30 PM\nCaregiver: Monique Lowry\nTheir visits in the next 36 hours:\n- S042 | Tue 8:00 PM to 8:00 AM | Mr. Sims\n\nText: cant make Mr. Sims tonight, my babysitter canceled",
+  "out": {
+   "shift_ids": [
+    "S042"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.14,
+  "cost_usd": 0.003
+ },
+ "57ac84d5f6a1bd3f": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Teresa, can you cover Mr. Sims Tue 8 pm to 8 am? About 30 min from home. Reply YES or NO.\nReply: I can but I can't get there till 8:30 pm",
+  "out": {
+   "intent": "counter",
+   "arrive_time": "8:30 PM"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 0.89,
+  "cost_usd": 0.0027
+ },
+ "f1ee545a10e706d6": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Donna (wife of Mr. Sims)\nVisit: Tue Dec 8, 8:30 pm to 8 am\nCovering caregiver: Teresa\nHas Teresa visited Mr. Sims before: no\nArrival is 30 minutes after the usual start time.",
+  "out": {
+   "text": "Hi Donna, a quick schedule update for Mr. Sims: on Tue Dec 8, Teresa will be covering the overnight visit. She'll arrive at 8:30 pm, 30 minutes later than usual, and stay until 8 am. It will be her first visit with him. Thank you! - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.07,
+  "cost_usd": 0.00382
+ },
+ "c9e81692b02d2601": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Jasmine, can you cover Mr. Sims Tue 8 pm to 8 am? About 28 min from home. Reply YES or NO.\nReply: Can do it if 8:30 pm is ok",
+  "out": {
+   "intent": "counter",
+   "arrive_time": "8:30 PM"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.26,
+  "cost_usd": 0.0027
+ },
+ "aad6c944264a48b0": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Rosa, can you cover Mr. Sims Tue 8 pm to 8 am? About 29 min from home. Reply YES or NO.\nReply: ¿Dónde es?",
+  "out": {
+   "intent": "question",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.21,
+  "cost_usd": 0.00251
+ },
+ "17c85ddad2d7261e": {
+  "kind": "callout",
+  "input": "Current time: Tue 10:00 PM\nCaregiver: Marcus Sarratt\nTheir visits in the next 36 hours:\n- S075 | Wed 12:00 PM to 4:00 PM | Mr. Lyles\n- S076 | Wed 5:00 PM to 9:00 PM | Mr. Lyles\n\nText: I have been throwing up all evening, I can't come in tomorrow",
+  "out": {
+   "shift_ids": [
+    "S075",
+    "S076"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.83,
+  "cost_usd": 0.0032
+ },
+ "2b01ddc08b9b1e5f": {
+  "kind": "callout",
+  "input": "Current time: Wed 5:00 AM\nCaregiver: Veronica Yarbrough\nTheir visits in the next 36 hours:\n- S071 | Wed 12:00 PM to 4:00 PM | Mrs. Bobo\n- S096 | Wed 5:00 PM to 9:00 PM | Mrs. Wingo\n- S093 | Thu 8:00 AM to 12:00 PM | Mrs. Smith\n- S098 | Thu 5:00 PM to 9:00 PM | Mrs. Wingo\n\nText: This is Veronica, I fell on the steps and my ankle is swollen. Can't do Mrs. Bobo Wed",
+  "out": {
+   "shift_ids": [
+    "S071"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.43,
+  "cost_usd": 0.0035
+ },
+ "35e4422cf62c1d00": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Brenda, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 26 min from home. Reply YES or NO.\nReply: not this time",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.54,
+  "cost_usd": 0.00252
+ },
+ "f2270ac14888f4e9": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Latoya, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 23 min after Mr. Blackwell. Reply YES or NO.\nReply: where is it?",
+  "out": {
+   "intent": "question",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.84,
+  "cost_usd": 0.00253
+ },
+ "939c16b338ab1419": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Andre, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 23 min from home. Reply YES or NO.\nReply: ok send me the address",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.95,
+  "cost_usd": 0.00402
+ },
+ "da67b6211fefd772": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Pam (wife of Mr. Lyles)\nVisit: Wed Dec 9, 12 pm to 4 pm\nCovering caregiver: Andre\nHas Andre visited Mr. Lyles before: no",
+  "out": {
+   "text": "Hi Pam, a quick schedule update: Andre will be visiting Mr. Lyles this Wednesday, Dec 9, from 12 pm to 4 pm. This will be Andre's first visit with him. Please call us with any questions. Thank you! - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.02,
+  "cost_usd": 0.00346
+ },
+ "7c1434544063c523": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Latoya, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 23 min after Mr. Blackwell. Reply YES or NO. Wed 12 pm to 4 pm (4 hours), about 23 min after Mr. Blackwell. Can you take it?\nReply: ok I'll take it",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.26,
+  "cost_usd": 0.00273
+ },
+ "f063e50433362134": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Paula, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 21 min from home. Reply YES or NO.\nReply: Wish I could but no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.37,
+  "cost_usd": 0.00252
+ },
+ "319c06296c5afbe8": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Andre, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 23 min from home. Reply YES or NO.\nReply: I can do that one",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.07,
+  "cost_usd": 0.00252
+ },
+ "5f0406b39bd0583a": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Pam (wife of Mr. Lyles)\nVisit: Wed Dec 9, 5 pm to 9 pm\nCovering caregiver: Andre\nHas Andre visited Mr. Lyles before: no",
+  "out": {
+   "text": "Hi Pam, a quick schedule update for Mr. Lyles: Andre will be covering his visit on Wednesday, Dec 9, from 5 pm to 9 pm. This will be Andre's first visit with him. Please call us with any questions. Thank you! - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.02,
+  "cost_usd": 0.00352
+ },
+ "c404c54f1a9bc673": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Kayla, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 26 min from home. Reply YES or NO.\nReply: only if I can start at 6:30 pm",
+  "out": {
+   "intent": "counter",
+   "arrive_time": "6:30 PM"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.27,
+  "cost_usd": 0.00269
+ },
+ "4685a3beb3809723": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Tamika, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 42 min from home. Reply YES or NO.\nReply: how long is the shift?",
+  "out": {
+   "intent": "question",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.23,
+  "cost_usd": 0.00251
+ },
+ "b4eeabadfa01b759": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Angela, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 43 min from home. Reply YES or NO.\nReply: Sorry I'm out of town",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.23,
+  "cost_usd": 0.00254
+ },
+ "bffa979a826b25f8": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Jasmine, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 31 min from home. Reply YES or NO.\nReply: Yes ma'am I can go",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.05,
+  "cost_usd": 0.00255
+ },
+ "cc4ed9399624267f": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Dale (wife of Mrs. Bobo)\nVisit: Wed Dec 9, 12 pm to 4 pm\nCovering caregiver: Jasmine\nHas Jasmine visited Mrs. Bobo before: no",
+  "out": {
+   "text": "Hi Dale, a quick schedule update: Jasmine will be with Mrs. Bobo this Wednesday, Dec 9, from 12 pm to 4 pm. It will be her first visit, and we'll make sure she's ready. Please call us with any questions. - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.72,
+  "cost_usd": 0.00444
+ },
+ "bc83541794e4f30a": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Tamika, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 42 min from home. Reply YES or NO. Wed 12 pm to 4 pm (4 hours), about 42 min from home. Can you take it?\nReply: too far for me, sorry",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.65,
+  "cost_usd": 0.00267
+ },
+ "609e6c28825e6bb2": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Yolanda, can you cover Mr. Lyles Wed 12 pm to 4 pm? About 18 min from home. Reply YES or NO.\nReply: no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.15,
+  "cost_usd": 0.00251
+ },
+ "8273f38ae723f875": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Latoya, can you cover Mr. Lyles Wed 5 pm to 9 pm? About 21 min from home. Reply YES or NO.\nReply: no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.67,
+  "cost_usd": 0.0025
+ },
+ "af532ce4fe14f3e5": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Paula, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 22 min from home. Reply YES or NO.\nReply: call me",
+  "out": {
+   "intent": "unclear",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.2,
+  "cost_usd": 0.00253
+ },
+ "90074094488b7f6d": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Keisha, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 36 min after Mr. Petty. Reply YES or NO.\nReply: Sorry I'm out of town",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.35,
+  "cost_usd": 0.00257
+ },
+ "b265ffbd49506f82": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Latoya, can you cover Mrs. Bobo Wed 12 pm to 4 pm? About 28 min after Mr. Blackwell. Reply YES or NO.\nReply: Sorry I'm out of town",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.13,
+  "cost_usd": 0.00258
+ },
+ "f03305c2c05514a5": {
+  "kind": "callout",
+  "input": "Current time: Thu 3:30 PM\nCaregiver: Sonia Cash\nTheir visits in the next 36 hours:\n- S114 | Thu 5:00 PM to 9:00 PM | Mrs. Hernandez\n\nText: Sonia here. Family emergency out of town, I need to miss Thu. Very sorry to do this",
+  "out": {
+   "shift_ids": [
+    "S114"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.45,
+  "cost_usd": 0.00305
+ },
+ "786a0510a3a92709": {
+  "kind": "callout",
+  "input": "Current time: Thu 10:00 PM\nCaregiver: Lucia Ellison\nTheir visits in the next 36 hours:\n- S074 | Fri 12:00 PM to 4:00 PM | Mrs. Bobo\n- S040 | Fri 5:00 PM to 9:00 PM | Mrs. Gonzalez\n\nText: Buenas noches, soy Lucia. Mañana no puedo ir con Mrs. Gonzalez, tengo que llevar a mi mamá al hospital. Lo siento mucho.",
+  "out": {
+   "shift_ids": [
+    "S040"
+   ],
+   "confident": true,
+   "language": "es"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.09,
+  "cost_usd": 0.00332
+ },
+ "e00da2b5bfb79902": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Carmen, can you cover Mrs. Gonzalez Fri 5 pm to 9 pm? About 19 min after Mr. Lyles. Reply YES or NO.\nReply: No puedo mañana, lo siento",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.23,
+  "cost_usd": 0.00259
+ },
+ "acb3fed4c70febdc": {
+  "kind": "callout",
+  "input": "Current time: Fri 11:00 PM\nCaregiver: Denise Gaines\nTheir visits in the next 36 hours:\n- S027 | Sat 8:00 AM to 12:00 PM | Mrs. Bishop\n- S028 | Sun 8:00 AM to 12:00 PM | Mrs. Bishop\n\nText: Hi, sorry so late. my daughter's daycare closed tomorrow, I can't do Mrs. Bishop in the morning",
+  "out": {
+   "shift_ids": [
+    "S027"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.52,
+  "cost_usd": 0.00323
+ },
+ "04351a7c51779289": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Tamika, can you cover Mrs. Bishop Sat 8 am to 12 pm? About 33 min from home. Reply YES or NO.\nReply: no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.24,
+  "cost_usd": 0.0025
+ },
+ "77bf85a3d07a2e62": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Carmen, can you cover Mrs. Bishop Sat 8 am to 12 pm? About 12 min from home. Reply YES or NO.\nReply: call me",
+  "out": {
+   "intent": "unclear",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.31,
+  "cost_usd": 0.00253
+ },
+ "490cc66aae8f349d": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Carmen, can you cover Mrs. Bishop Sat 8 am to 12 pm? About 12 min from home. Reply YES or NO. Just to confirm, can you take it? Reply YES or NO.\nReply: can't, sorry",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.28,
+  "cost_usd": 0.00261
+ },
+ "351db4007963e09c": {
+  "kind": "callout",
+  "input": "Current time: Sat 6:30 AM\nCaregiver: Erica Waldrop\nTheir visits in the next 36 hours:\n- S099 | Sat 9:00 AM to 1:00 PM | Mrs. Wingo\n- S051 | Sun 8:00 AM to 12:00 PM | Mrs. Turner\n\nText: Power is out and the road by my house is flooded, I can't get out for my 9 am",
+  "out": {
+   "shift_ids": [
+    "S099"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.29,
+  "cost_usd": 0.00316
+ },
+ "902150097fd3f1fd": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Teresa, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 40 min from home. Reply YES or NO.\nReply: I could come at 10:30 am but not before",
+  "out": {
+   "intent": "counter",
+   "arrive_time": "10:30 AM"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.41,
+  "cost_usd": 0.00269
+ },
+ "7f7c411f1c893585": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Denise, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 19 min from home. Reply YES or NO.\nReply: only if I can start at 10:30 am",
+  "out": {
+   "intent": "counter",
+   "arrive_time": "10:30 AM"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.09,
+  "cost_usd": 0.00268
+ },
+ "1ec9e854db7649e2": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Gabriela, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 43 min from home. Reply YES or NO.\nReply: Sí, yo lo cubro",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.24,
+  "cost_usd": 0.00255
+ },
+ "bf67f6b86e7ee30d": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Pam (son of Mrs. Wingo)\nVisit: Sat Dec 12, 9 am to 1 pm\nCovering caregiver: Gabriela\nHas Gabriela visited Mrs. Wingo before: no",
+  "out": {
+   "text": "Hi Pam, a quick schedule update for your mom: Gabriela will be with Mrs. Wingo this Saturday, Dec 12, from 9 am to 1 pm. It will be her first visit, and she's looking forward to meeting her. Please reach out with any questions. - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.73,
+  "cost_usd": 0.00361
+ },
+ "9285ec2f58d348c5": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Monique, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 45 min from home. Reply YES or NO.\nReply: how long is the shift?",
+  "out": {
+   "intent": "question",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.03,
+  "cost_usd": 0.0025
+ },
+ "22f7c8860ff9d8c8": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Veronica, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 9 min from home. Reply YES or NO.\nReply: No puedo mañana, lo siento",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.23,
+  "cost_usd": 0.00255
+ },
+ "3a839526c83b8f45": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Brittany, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 32 min from home. Reply YES or NO.\nReply: Let me check with my husband and get back to you",
+  "out": {
+   "intent": "unclear",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.27,
+  "cost_usd": 0.00257
+ },
+ "6a05e76bcf6b65c7": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Carmen, can you cover Mrs. Wingo Sat 9 am to 1 pm? About 29 min from home. Reply YES or NO.\nReply: I can do that one",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.09,
+  "cost_usd": 0.00252
+ },
+ "2e10576bf9613cad": {
+  "kind": "callout",
+  "input": "Current time: Sun 1:00 AM\nCaregiver: Destiny Rhyne\nTheir visits in the next 36 hours:\n- S157 | Sun 8:00 AM to 12:00 PM | Mr. Vaughn\n\nText: Destiny - my grandmother passed this morning and I have to drive to Columbia. Can't work Mr. Vaughn today",
+  "out": {
+   "shift_ids": [
+    "S157"
+   ],
+   "confident": true,
+   "language": "en"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.35,
+  "cost_usd": 0.00309
+ },
+ "db626047f8500700": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Crystal, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 16 min from home. Reply YES or NO.\nReply: No sorry",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.26,
+  "cost_usd": 0.00252
+ },
+ "58654fcda5838de3": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Carmen, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 23 min from home. Reply YES or NO.\nReply: No sorry",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.33,
+  "cost_usd": 0.00252
+ },
+ "94da1b7b8345cc84": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Shanice, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 21 min from home. Reply YES or NO.\nReply: Wish I could but no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.27,
+  "cost_usd": 0.00253
+ },
+ "5604f1b20bf713f1": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Teresa, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 36 min from home. Reply YES or NO.\nReply: Sí, yo lo cubro",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.21,
+  "cost_usd": 0.00254
+ },
+ "83b0ef487dd0665a": {
+  "kind": "family",
+  "input": "Language: English\nFamily member: Sharon (granddaughter of Mr. Vaughn)\nVisit: Sun Dec 13, 8 am to 12 pm\nCovering caregiver: Teresa\nHas Teresa visited Mr. Vaughn before: no",
+  "out": {
+   "text": "Hi Sharon, a quick schedule update: Teresa will be caring for your grandfather on Sunday, Dec 13, from 8 am to 12 pm. This will be her first visit with Mr. Vaughn, and she's looking forward to meeting him. Please reach out with any questions. - the office"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 2.04,
+  "cost_usd": 0.0037
+ },
+ "b5e86fb4961b2b97": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Monique, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 41 min from home. Reply YES or NO.\nReply: I could come at 9:30 am but not before",
+  "out": {
+   "intent": "counter",
+   "arrive_time": "9:30 AM"
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.47,
+  "cost_usd": 0.00269
+ },
+ "a12cb57cdab46fe4": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Darnell, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 37 min from home. Reply YES or NO.\nReply: Yes ma'am I can go",
+  "out": {
+   "intent": "accept",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.06,
+  "cost_usd": 0.00254
+ },
+ "128ad9df9a5d4131": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Tamika, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 41 min from home. Reply YES or NO.\nReply: no",
+  "out": {
+   "intent": "decline",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.25,
+  "cost_usd": 0.0025
+ },
+ "a1ed91839006e952": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Paula, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 15 min from home. Reply YES or NO.\nReply: 👍",
+  "out": {
+   "intent": "unclear",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.27,
+  "cost_usd": 0.00253
+ },
+ "a01ab74141baf03d": {
+  "kind": "reply",
+  "input": "Offer sent: Hi Brittany, can you cover Mr. Vaughn Sun 8 am to 12 pm? About 28 min from home. Reply YES or NO.\nReply: where is it?",
+  "out": {
+   "intent": "question",
+   "arrive_time": ""
+  },
+  "model": "claude-opus-5-5",
+  "latency_s": 1.85,
+  "cost_usd": 0.0025
+ }
+}
