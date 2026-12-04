@@ -2338,7 +2338,7 @@
    "open": "CO12",
    "from": "agent",
    "to": "Sharon Vaughn (granddaughter)",
-   "text": "Hi Sharon, Teresa will be with Mr. Vaughn at 8 am. - the office",
+   "text": "Hi Sharon, a quick schedule update: Teresa will be caring for your grandfather on Sunday, Dec 13, from 8 am to 12 pm. This will be her first visit with Mr. Vaughn, and she's looking forward to meeting him. Please reach out with any questions. - the office",
    "kind": "family"
   },
   {
@@ -2385,7 +2385,7 @@
  "checks": {
   "callout_ids_rejected": 0,
   "reply_rechecked": 0,
-  "family_text_fallback": 1,
+  "family_text_fallback": 0,
   "double_booking_prevented": 0
  },
  "reads": [

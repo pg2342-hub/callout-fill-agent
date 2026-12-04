@@ -11,3 +11,4 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
       - run: pytest -q
+      - run: python scripts/build_demo.py --check

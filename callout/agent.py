@@ -25,8 +25,8 @@ WAVE_GAP = 15
 DEADLINE = 90
 QUIET_START, QUIET_END = 22 * 60, 5 * 60 + 30
 LATE_OK = 30
-PRIVATE = re.compile(r"\b(sick|fever|ill|hospital|car|flood|funeral|passed|throwing|urgent|emergency|babysitter|"
-                     r"daycare|ankle|fell|enferm|hospital|emergencia)\w*", re.I)
+PRIVATE = re.compile(r"\b(sick\w*|fever\w*|ill|illness|hospital\w*|car|flood\w*|funeral|passed away|throwing up|"
+                     r"urgent care|emergenc\w*|babysitter|daycare|ankle|fell|enferm\w*|emergencia)\b", re.I)
 
 
 def tshort(m: int) -> str:

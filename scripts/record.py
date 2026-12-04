@@ -1,6 +1,9 @@
 """Live run: the featured week with Claude reading every text and writing the family texts.
 Saves every call to runs/claude/calls.json (for replay) and the week's outcome to runs/claude/week.json.
-Run in GitHub Actions with ANTHROPIC_API_KEY. About 60 short calls."""
+Run in GitHub Actions with ANTHROPIC_API_KEY. About 80 short calls.
+
+  python scripts/record.py --replay   rebuild week.json from the recorded calls after a code-side change
+                                      (no API calls; keeps the recorded usage)"""
 
 from __future__ import annotations
 
@@ -18,6 +21,13 @@ OUT = Path(__file__).resolve().parents[1] / "runs" / "claude"
 def main() -> None:
     ag = A.build()
     cos = S.pick_callouts(ag)
+    if "--replay" in sys.argv:
+        usage = json.loads((OUT / "week.json").read_text())["usage"]
+        res = G.Run(ag, L.ReplayLLM(), cos).run()
+        res["usage"] = usage
+        (OUT / "week.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=list))
+        print(json.dumps(res["checks"]))
+        return
     llm = L.ClaudeLLM()
     res = G.Run(ag, llm, cos).run()
     llm.save()
